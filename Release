@@ -1,8 +1,0 @@
-Origin: vFake
-Label: vFake
-Suite: stable
-Version: 2.10.86
-Codename: vfake
-Architectures: iphoneos-arm64 iphoneos-arm64e
-Components: main
-Description: vFake (ViFTool) — By Quang Vinh
