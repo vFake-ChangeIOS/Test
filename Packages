@@ -6,13 +6,13 @@ Author: Quang Vinh
 Section: Tweaks
 Depends: mobilesubstrate | ellekit, firmware (>= 15.0), coreutils, findutils, grep, sed, tar, ldid, gawk | mawk
 Architecture: iphoneos-arm64
-Version: 3.0.9
+Version: 3.0.10
 Installed-Size: 48224
-Filename: vFake_3.0.9_iphoneos-arm64.deb
-Size: 12903628
-MD5sum: aa6943a88cb8ae7d8fce1fabf274c0e4
-SHA1: 96b919cb0d687ae97e77a3a4faac52227a3d9359
-SHA256: 840ae04648d3546c834d6b9b3d3d47e2b87b09386079c72ee9b9299356337625
+Filename: vFake_3.0.10_iphoneos-arm64.deb
+Size: 12903706
+MD5sum: 7587ce181d3a219d050c8165d548c45b
+SHA1: 8ac726bbc7c8fa4ae8b4c655be5ed0a6ef31e5f8
+SHA256: f6d27a44c9586ae998bcf27c46df4d8bb70c3033d0e3e05d32cd69d3fffcbc74
 
 Package: com.vif.tool
 Name: vFake
@@ -22,11 +22,11 @@ Author: Quang Vinh
 Section: Tweaks
 Depends: mobilesubstrate | ellekit, firmware (>= 15.0), coreutils, findutils, grep, sed, tar, ldid, gawk | mawk
 Architecture: iphoneos-arm64e
-Version: 3.0.9
+Version: 3.0.10
 Installed-Size: 48224
-Filename: vFake_3.0.9_iphoneos-arm64e.deb
-Size: 12903638
-MD5sum: bffe6ecaaab33116fa2bc65b70653c45
-SHA1: 1a4f77046bc1f8efda56687d1e2e88c5340e78de
-SHA256: 5c7ba4d5fec4be8afc24048b9dceee32a11d1f871cba802bb1072bc493d2c36f
+Filename: vFake_3.0.10_iphoneos-arm64e.deb
+Size: 12903708
+MD5sum: 4eb82aa069659ff4f6bffc610e1a802c
+SHA1: 0a5478d082404b724eaa1d4a6c43123975a34ddc
+SHA256: 36eb2ec14ad1c1af1727939170e00f2b15012f0587bfbab39f7bd90b59d7cd1a
 
